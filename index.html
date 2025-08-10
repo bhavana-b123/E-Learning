@@ -1,0 +1,82 @@
+HTML Files:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="main.css">
+    <script>
+        window.onload = function() {
+            if (!localStorage.getItem('userDetails')) {
+                window.location.href = 'login.html';
+            }
+        };
+    </script>
+</head>
+<frameset rows="14%, 73%, 7%" border="1px">
+    <frame src="logocheck.html">Top</frame>
+    <frameset cols="20%, 80%">
+        <frame src="index.html">Index</frame>
+        <frame src="mainframe.html" name="Main">Main</frame>
+    </frameset>
+</frameset>
+</html>
+
+### Aboutus.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="aboutus.css">
+</head>
+<body>
+    <h1><i>ABOUT THE THOUGHT</i></h1>
+    <!-- content here -->
+</body>
+</html>
+
+### Cconcepts.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Concepts</title>
+    <link rel="stylesheet" href="cconcepts.css">
+</head>
+<body>
+    <h1>C Programming Concepts</h1>
+    <!-- content here -->
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Code Compiler</title>
+    <link rel="stylesheet" href="compiler.css">
+</head>
+<body>
+    <h2>Online Code Compiler</h2>
+    <label for="language">Choose Language:</label>
+    <select id="language">
+        <!-- options here -->
+    </select>
+    <textarea id="code" rows="10" placeholder="Write your code here..."></textarea>
+    <button onclick="executeCode()">Run Code</button>
+    <h3>Output:</h3>
+    <pre id="output"></pre>
+    <script>
+        async function executeCode() {
+            // code here
+        }
+    </script>
+</body>
+</html>
